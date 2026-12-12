@@ -1,0 +1,17 @@
+{
+  "name": "Project Madras",
+  "short_name": "Madras",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101518",
+  "theme_color": "#101518",
+  "description": "Explore Chennai on foot, by road and by metro.",
+  "icons": [
+    {"src":"./madras-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./madras-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"./madras-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
