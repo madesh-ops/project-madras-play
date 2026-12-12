@@ -1,0 +1,41 @@
+Project Madras | Asset and data credits
+
+This work is based on "Spider-Man (2017; Homecoming - Tech Suit)" (https://sketchfab.com/3d-models/spider-man-2017-homecoming-tech-suit-6f58018044e147c08b8c2d7f552f46d1) by Mr. P (https://sketchfab.com/mrpgremlin) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Remapped to the player skeleton, simplified the mesh and compressed the suit textures.
+
+Sidewalk passengers
+"20 NPC Characters Pack - Lowpoly" by ANTISEMITIC
+https://sketchfab.com/3d-models/20-npc-characters-pack-lowpoly-be953ba983844586895ef8caf303e3f4
+"Indian Man in suit" by Nodeaxis Interactive
+https://sketchfab.com/3d-models/indian-man-in-suit-985dd9756d89464b9380414b5b12d8aa
+Both licensed under Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+Rigged or remapped to a common skeleton, simplified and compressed. Pedestrians share the player's Mixamo Walking, Idle and Breathing Idle takes.
+
+Street data and minimap © OpenStreetMap contributors, Open Database License 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Local derived database in map.json under the same licence. Coordinates are rotated into a local metre grid around Arumbakkam.
+
+Player character "Gangster 2255" by 00amza, Creative Commons Attribution 4.0.
+https://sketchfab.com/3d-models/gangster-2255-2f9e7704dee047a2916c2b9f81c951ff
+https://creativecommons.org/licenses/by/4.0/
+Converted to metres, compressed the mesh and diffuse texture, adapted the rig and replaced the animation.
+Animation source: 14 Adobe Mixamo FBX takes supplied by the project owner. Retargeted to the player skeleton and embedded in player.glb for in-game playback. The original FBX files are excluded from the static build.
+https://www.mixamo.com/
+
+Poly Haven | CC0
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/concrete_wall_004
+https://polyhaven.com/license
+Original menu illustration and facade textures generated for this project with OpenAI image generation. Shop graphics are fictional and may contain imperfect lettering. All sound is synthesized at runtime.
+
+Visual and geographic references
+https://commons.wikimedia.org/wiki/File:Arumbakkam_Metro_Station.jpg
+https://chennaimetrorail.org/station-information/arumbakkam/
+
+Basis Universal transcoder © Binomial LLC, Apache 2.0
+https://github.com/BinomialLLC/basis_universal
+Rapier 3D © Dimforge, Apache 2.0
+Fonts Anton and Barlow Condensed via Fontsource, SIL OFL.
+See licenses/ for bundled notices.
