@@ -49,3 +49,20 @@ Adapted in Blender with separated wheels and driver door, revised materials and 
 This adapted car model is shared under CC BY-NC-SA 4.0
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 Entry and exit animations supplied by the project owner, retargeted to the player rig.
+
+Classic Motorbike (Herald Classic 125) by DeclanLea14
+https://sketchfab.com/3d-models/24158b63a5ed4e9f90b2b8f6b37dc399
+https://creativecommons.org/licenses/by/4.0/
+Simplified in Blender, removed the stand and separated the wheels.
+
+Cyberpunk bike by daCruz, based on a concept by Fernando Correa
+https://sketchfab.com/3d-models/efcf679a115c487face1adc2ce7e8b8c
+https://www.artstation.com/artwork/8lWYdE
+https://creativecommons.org/licenses/by-nc/4.0/
+Rebuilt materials, removed the duplicate shell and separated the wheels.
+
+1965 Pontiac GTO by Ddiaz Design
+https://sketchfab.com/3d-models/b70ebfcb415146c7b8442ea2877af7ad
+Separated the wheels and driver door, revised materials and compressed for web.
+The adapted Pontiac model is shared under CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
