@@ -39,3 +39,13 @@ https://github.com/BinomialLLC/basis_universal
 Rapier 3D © Dimforge, Apache 2.0
 Fonts Anton and Barlow Condensed via Fontsource, SIL OFL.
 See licenses/ for bundled notices.
+
+Corvette • car.glb
+"Harlow's Chevrolet Corvette Stingray NFS Unbound" by Ddiaz Design
+https://sketchfab.com/3d-models/17f5779153c241c18ca8b5d315d94155
+https://sketchfab.com/ddiaz-design
+Original listing also credits GM25 and identifies Need for Speed Unbound as the source.
+Adapted in Blender with separated wheels and driver door, revised materials and mesh compression.
+This adapted car model is shared under CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Entry and exit animations supplied by the project owner, retargeted to the player rig.
