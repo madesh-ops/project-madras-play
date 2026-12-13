@@ -33,6 +33,10 @@ Original menu illustration and facade textures generated for this project with O
 Visual and geographic references
 https://commons.wikimedia.org/wiki/File:Arumbakkam_Metro_Station.jpg
 https://chennaimetrorail.org/station-information/arumbakkam/
+Anna Nagar Tower Park: tower photographs on Wikimedia Commons, consulted for modeling only
+Anna Nagar trees: "Tree low poly" and "Big banyan tree" models supplied by the project owner; the banyan reduced and rescaled for web (author and licence to be added)
+https://commons.wikimedia.org/wiki/Category:Anna_Nagar_Tower_Park
+https://en.wikipedia.org/wiki/Anna_Nagar_Tower_Park
 
 Basis Universal transcoder © Binomial LLC, Apache 2.0
 https://github.com/BinomialLLC/basis_universal
@@ -66,3 +70,10 @@ https://sketchfab.com/3d-models/b70ebfcb415146c7b8442ea2877af7ad
 Separated the wheels and driver door, revised materials and compressed for web.
 The adapted Pontiac model is shared under CC BY-NC-SA 4.0
 https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Line 4 stations, commercial landmarks, signage, road texture and alignment adapted from Chennai Metro 3D
+https://github.com/madesh-ops/chennai-metro-3d/tree/6381503880e6582800a1adbda103724ae0d40721
+Copyright (c) 2026 madesh-ops and Chennai Metro 3D contributors
+MIT license included in chennai-metro-3d-LICENSE.txt
+Line 4 alignment data © OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
