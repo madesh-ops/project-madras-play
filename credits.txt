@@ -77,3 +77,13 @@ Copyright (c) 2026 madesh-ops and Chennai Metro 3D contributors
 MIT license included in chennai-metro-3d-LICENSE.txt
 Line 4 alignment data © OpenStreetMap contributors, ODbL 1.0
 https://www.openstreetmap.org/copyright
+
+Street car library (ten generic cars: compact, coupe, hatchback, minivan, offroad, pickup,
+sedan, sport, SUV, wagon), supplied by the project owner as one FBX (fab.fbx; the name suggests Fab.com, source unverified)
+Licence: NOT YET CONFIRMED. The pack shipped without a licence file; the project owner
+still needs to confirm its licence terms and author attribution before distribution.
+Re-framed and split in Blender (tools/vehicle-pack.py), paint regions neutralised for
+per-car colours, glossiness inverted to roughness and packed with metalness into one
+ORM atlas, textures downscaled to WebP atlases and meshes meshopt-compressed
+(tools/vehicle-pack.mjs). The Coupe uses the spare wheel_1 texture (its wheel_F texture
+was missing from the pack).
