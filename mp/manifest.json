@@ -1,0 +1,1448 @@
+{
+ "version": 1,
+ "bodies": [
+  {
+   "id": "male",
+   "label": "Male",
+   "file": "mp/body-male.glb",
+   "lod": "mp/body-male-lod1.glb",
+   "height": [
+    0.94,
+    1.05
+   ],
+   "defaults": {
+    "hair": 2,
+    "top": 0,
+    "bottom": 0,
+    "shoes": 0
+   }
+  },
+  {
+   "id": "female",
+   "label": "Female",
+   "file": "mp/body-female.glb",
+   "lod": "mp/body-female-lod1.glb",
+   "height": [
+    0.89,
+    0.98
+   ],
+   "defaults": {
+    "hair": 6,
+    "top": 7,
+    "bottom": 4,
+    "shoes": 4
+   }
+  }
+ ],
+ "skins": [
+  {
+   "id": "fair",
+   "label": "Fair",
+   "maps": {
+    "male": "mp/skin-male-fair.webp",
+    "female": "mp/skin-female-fair.webp"
+   },
+   "color": "#c99a7c"
+  },
+  {
+   "id": "wheatish",
+   "label": "Wheatish",
+   "maps": {
+    "male": "mp/skin-male-wheatish.webp",
+    "female": "mp/skin-female-wheatish.webp"
+   },
+   "color": "#b07e5c"
+  },
+  {
+   "id": "medium",
+   "label": "Medium brown",
+   "maps": {
+    "male": "mp/skin-male-medium.webp",
+    "female": "mp/skin-female-medium.webp"
+   },
+   "color": "#946446"
+  },
+  {
+   "id": "brown",
+   "label": "Brown",
+   "maps": {
+    "male": "mp/skin-male-brown.webp",
+    "female": "mp/skin-female-brown.webp"
+   },
+   "color": "#7a4f36"
+  },
+  {
+   "id": "dark",
+   "label": "Dark brown",
+   "maps": {
+    "male": "mp/skin-male-dark.webp",
+    "female": "mp/skin-female-dark.webp"
+   },
+   "color": "#5c3a27"
+  },
+  {
+   "id": "deep",
+   "label": "Deep brown",
+   "maps": {
+    "male": "mp/skin-male-deep.webp",
+    "female": "mp/skin-female-deep.webp"
+   },
+   "color": "#42281b"
+  }
+ ],
+ "morphs": [
+  {
+   "key": "face_width",
+   "label": "Face width",
+   "group": "face",
+   "negative": "face_narrow"
+  },
+  {
+   "key": "jaw_wide",
+   "label": "Jaw width",
+   "group": "face",
+   "negative": "jaw_narrow"
+  },
+  {
+   "key": "chin_out",
+   "label": "Chin",
+   "group": "face",
+   "negative": "chin_in"
+  },
+  {
+   "key": "chin_long",
+   "label": "Chin height",
+   "group": "face",
+   "negative": "chin_short"
+  },
+  {
+   "key": "cheekbones_high",
+   "label": "Cheekbones",
+   "group": "face",
+   "negative": "cheekbones_low"
+  },
+  {
+   "key": "cheeks_full",
+   "label": "Cheeks",
+   "group": "face",
+   "negative": "cheeks_hollow"
+  },
+  {
+   "key": "nose_wide",
+   "label": "Nose width",
+   "group": "face",
+   "negative": "nose_thin"
+  },
+  {
+   "key": "nose_long",
+   "label": "Nose length",
+   "group": "face",
+   "negative": "nose_short"
+  },
+  {
+   "key": "nose_hump",
+   "label": "Nose bridge",
+   "group": "face",
+   "negative": "nose_concave"
+  },
+  {
+   "key": "eyes_big",
+   "label": "Eye size",
+   "group": "face",
+   "negative": "eyes_small"
+  },
+  {
+   "key": "eyes_apart",
+   "label": "Eye spacing",
+   "group": "face",
+   "negative": "eyes_close"
+  },
+  {
+   "key": "lips_full",
+   "label": "Lip fullness",
+   "group": "face",
+   "negative": "lips_thin"
+  },
+  {
+   "key": "mouth_wide",
+   "label": "Mouth width",
+   "group": "face",
+   "negative": "mouth_narrow"
+  },
+  {
+   "key": "brows_up",
+   "label": "Brow height",
+   "group": "face",
+   "negative": "brows_down"
+  },
+  {
+   "key": "ears_big",
+   "label": "Ears",
+   "group": "face",
+   "negative": "ears_small"
+  },
+  {
+   "key": "body_heavy",
+   "label": "Weight",
+   "group": "body",
+   "negative": "body_slim"
+  },
+  {
+   "key": "body_muscular",
+   "label": "Muscle",
+   "group": "body",
+   "negative": "body_soft"
+  },
+  {
+   "key": "chest_big",
+   "label": "Chest",
+   "group": "body",
+   "negative": "chest_small",
+   "bodies": [
+    "male"
+   ]
+  },
+  {
+   "key": "bust_big",
+   "label": "Bust",
+   "group": "body",
+   "negative": "bust_small",
+   "bodies": [
+    "female"
+   ]
+  },
+  {
+   "key": "waist_wide",
+   "label": "Waist",
+   "group": "body",
+   "negative": "waist_narrow"
+  },
+  {
+   "key": "hips_wide",
+   "label": "Hips",
+   "group": "body",
+   "negative": "hips_narrow"
+  },
+  {
+   "key": "shoulders_wide",
+   "label": "Shoulders",
+   "group": "body",
+   "negative": "shoulders_narrow"
+  },
+  {
+   "key": "belly_out",
+   "label": "Belly",
+   "group": "body"
+  },
+  {
+   "key": "neck_thick",
+   "label": "Neck",
+   "group": "body",
+   "negative": "neck_thin"
+  }
+ ],
+ "hair": [
+  {
+   "id": "none",
+   "label": "None"
+  },
+  {
+   "id": "hair_buzz",
+   "label": "Buzz cut",
+   "files": {
+    "male": "mp/hair-buzz-male.glb"
+   }
+  },
+  {
+   "id": "hair_short02",
+   "label": "Short crop",
+   "files": {
+    "male": "mp/hair-short02-male.glb"
+   }
+  },
+  {
+   "id": "hair_short04",
+   "label": "Slicked back",
+   "files": {
+    "male": "mp/hair-short04-male.glb"
+   }
+  },
+  {
+   "id": "hair_short01",
+   "label": "Side part",
+   "files": {
+    "male": "mp/hair-short01-male.glb"
+   }
+  },
+  {
+   "id": "hair_messy",
+   "label": "Messy",
+   "files": {
+    "male": "mp/hair-messy-male.glb"
+   }
+  },
+  {
+   "id": "hair_long",
+   "label": "Long",
+   "files": {
+    "female": "mp/hair-long-female.glb"
+   }
+  },
+  {
+   "id": "hair_ponytail",
+   "label": "Ponytail",
+   "files": {
+    "female": "mp/hair-ponytail-female.glb"
+   }
+  },
+  {
+   "id": "hair_braid",
+   "label": "Two braids",
+   "files": {
+    "female": "mp/hair-braid-female.glb"
+   }
+  },
+  {
+   "id": "hair_frenchbraid",
+   "label": "French braid",
+   "files": {
+    "female": "mp/hair-frenchbraid-female.glb"
+   }
+  },
+  {
+   "id": "hair_bob",
+   "label": "Bob",
+   "files": {
+    "female": "mp/hair-bob-female.glb"
+   }
+  },
+  {
+   "id": "hair_bun",
+   "label": "Bun",
+   "files": {
+    "female": "mp/hair-bun-female.glb"
+   }
+  },
+  {
+   "id": "hair_pixie",
+   "label": "Pixie",
+   "files": {
+    "female": "mp/hair-pixie-female.glb"
+   }
+  }
+ ],
+ "hairColors": [
+  "#2b221d",
+  "#16110e",
+  "#4a2f1f",
+  "#6e4528",
+  "#946235",
+  "#c39a5c",
+  "#7e3420",
+  "#8d8a86",
+  "#d9d6d0"
+ ],
+ "facialHair": [
+  {
+   "id": "none",
+   "label": "None"
+  },
+  {
+   "id": "beard_stubble",
+   "label": "Stubble",
+   "files": {
+    "male": "mp/facialHair-stubble-male.glb"
+   }
+  },
+  {
+   "id": "beard_short",
+   "label": "Short beard",
+   "files": {
+    "male": "mp/facialHair-short-male.glb"
+   }
+  },
+  {
+   "id": "beard_moustache",
+   "label": "Moustache",
+   "files": {
+    "male": "mp/facialHair-moustache-male.glb"
+   }
+  },
+  {
+   "id": "beard_full",
+   "label": "Full beard",
+   "files": {
+    "male": "mp/facialHair-full-male.glb"
+   }
+  }
+ ],
+ "eyes": [
+  {
+   "id": "brown",
+   "label": "Brown",
+   "color": "#8a5a36"
+  },
+  {
+   "id": "darkbrown",
+   "label": "Dark brown",
+   "color": "#5a3820"
+  },
+  {
+   "id": "hazel",
+   "label": "Hazel",
+   "color": "#9a7a45"
+  },
+  {
+   "id": "green",
+   "label": "Green",
+   "color": "#6f8a55"
+  },
+  {
+   "id": "grey",
+   "label": "Grey",
+   "color": "#9aa2a8"
+  },
+  {
+   "id": "blue",
+   "label": "Blue",
+   "color": "#5e86b8"
+  }
+ ],
+ "top": [
+  {
+   "id": "top_tee",
+   "label": "T-shirt",
+   "files": {
+    "female": "mp/top-tee-female.glb",
+    "male": "mp/top-tee-male.glb"
+   },
+   "lod": {
+    "female": "mp/top-tee-female-lod1.glb",
+    "male": "mp/top-tee-male-lod1.glb"
+   },
+   "tint": [
+    "top_tee"
+   ],
+   "hides": [
+    "female_upperarms",
+    "female_upperarms2",
+    "female_chest2",
+    "female_chest3",
+    "female_chest4",
+    "female_torso",
+    "female_waist",
+    "female_chest5",
+    "male_upperarms",
+    "male_chest3",
+    "male_chest4",
+    "male_torso"
+   ]
+  },
+  {
+   "id": "top_polo",
+   "label": "Polo shirt",
+   "files": {
+    "male": "mp/top-polo-male.glb"
+   },
+   "lod": {
+    "male": "mp/top-polo-male-lod1.glb"
+   },
+   "tint": [
+    "top_polo"
+   ],
+   "hides": [
+    "male_upperarms",
+    "male_chest3",
+    "male_chest4",
+    "male_torso",
+    "male_hips",
+    "male_hips3"
+   ]
+  },
+  {
+   "id": "top_shirt",
+   "label": "Casual shirt",
+   "files": {
+    "male": "mp/top-shirt-male.glb"
+   },
+   "lod": {
+    "male": "mp/top-shirt-male-lod1.glb"
+   },
+   "tint": [
+    "top_shirt"
+   ],
+   "hides": [
+    "male_chest",
+    "male_chest2",
+    "male_upperarms",
+    "male_chest3",
+    "male_chest4",
+    "male_torso",
+    "male_hips",
+    "male_forearms"
+   ]
+  },
+  {
+   "id": "top_kurta",
+   "label": "Kurta top",
+   "files": {
+    "male": "mp/top-kurta-male.glb"
+   },
+   "lod": {
+    "male": "mp/top-kurta-male-lod1.glb"
+   },
+   "tint": [
+    "top_kurta"
+   ],
+   "hides": [
+    "male_chest2",
+    "male_upperarms",
+    "male_chest4",
+    "male_torso",
+    "male_hips",
+    "male_forearms",
+    "male_thighs",
+    "male_hips3"
+   ]
+  },
+  {
+   "id": "top_hoodie",
+   "label": "Hoodie",
+   "files": {
+    "female": "mp/top-hoodie-female.glb",
+    "male": "mp/top-hoodie-male.glb"
+   },
+   "lod": {
+    "female": "mp/top-hoodie-female-lod1.glb",
+    "male": "mp/top-hoodie-male-lod1.glb"
+   },
+   "tint": [
+    "top_hoodie"
+   ],
+   "hides": [
+    "female_upperarms",
+    "female_upperarms2",
+    "female_chest3",
+    "female_chest4",
+    "female_forearms",
+    "female_forearms2",
+    "female_waist",
+    "female_hips2",
+    "male_upperarms",
+    "male_chest4",
+    "male_hips",
+    "male_forearms",
+    "male_hips3"
+   ]
+  },
+  {
+   "id": "top_tank",
+   "label": "Vest",
+   "files": {
+    "male": "mp/top-tank-male.glb"
+   },
+   "lod": {
+    "male": "mp/top-tank-male-lod1.glb"
+   },
+   "tint": [
+    "top_tank"
+   ],
+   "hides": [
+    "male_chest3",
+    "male_chest4",
+    "male_torso"
+   ]
+  },
+  {
+   "id": "top_sweater",
+   "label": "Knit sweater",
+   "files": {
+    "female": "mp/top-sweater-female.glb",
+    "male": "mp/top-sweater-male.glb"
+   },
+   "lod": {
+    "female": "mp/top-sweater-female-lod1.glb",
+    "male": "mp/top-sweater-male-lod1.glb"
+   },
+   "tint": [
+    "top_sweater"
+   ],
+   "hides": [
+    "female_chest",
+    "female_upperarms",
+    "female_upperarms2",
+    "female_chest2",
+    "female_chest3",
+    "female_chest4",
+    "female_forearms",
+    "female_forearms2",
+    "female_torso",
+    "female_waist",
+    "female_chest5",
+    "female_hips",
+    "male_chest",
+    "male_chest2",
+    "male_upperarms",
+    "male_chest3",
+    "male_chest4",
+    "male_torso",
+    "male_hips",
+    "male_forearms"
+   ]
+  },
+  {
+   "id": "top_vneck",
+   "label": "V-neck top",
+   "files": {
+    "female": "mp/top-vneck-female.glb"
+   },
+   "lod": {
+    "female": "mp/top-vneck-female-lod1.glb"
+   },
+   "tint": [
+    "top_vneck"
+   ],
+   "hides": [
+    "female_torso",
+    "female_waist",
+    "female_hips",
+    "female_hips2"
+   ]
+  },
+  {
+   "id": "top_kurti",
+   "label": "Kurti",
+   "files": {
+    "female": "mp/top-kurti-female.glb"
+   },
+   "lod": {
+    "female": "mp/top-kurti-female-lod1.glb"
+   },
+   "tint": [
+    "top_kurti"
+   ]
+  },
+  {
+   "id": "top_blouse",
+   "label": "Long-sleeve top",
+   "files": {
+    "female": "mp/top-blouse-female.glb"
+   },
+   "lod": {
+    "female": "mp/top-blouse-female-lod1.glb"
+   },
+   "tint": [
+    "top_blouse"
+   ],
+   "hides": [
+    "female_chest3",
+    "female_forearms2",
+    "female_torso",
+    "female_waist",
+    "female_chest5",
+    "female_hips"
+   ]
+  },
+  {
+   "id": "top_camisole",
+   "label": "Paisley camisole",
+   "files": {
+    "female": "mp/top-camisole-female.glb"
+   },
+   "lod": {
+    "female": "mp/top-camisole-female-lod1.glb"
+   },
+   "hides": [
+    "female_chest3",
+    "female_chest4",
+    "female_torso",
+    "female_waist",
+    "female_chest5"
+   ]
+  },
+  {
+   "id": "top_cardigan",
+   "label": "Cardigan",
+   "files": {
+    "female": "mp/top-cardigan-female.glb"
+   },
+   "lod": {
+    "female": "mp/top-cardigan-female-lod1.glb"
+   },
+   "tint": [
+    "top_cardigan"
+   ],
+   "hides": [
+    "female_upperarms2"
+   ]
+  }
+ ],
+ "bottom": [
+  {
+   "id": "bottom_jeans",
+   "label": "Jeans",
+   "files": {
+    "male": "mp/bottom-jeans-male.glb"
+   },
+   "lod": {
+    "male": "mp/bottom-jeans-male-lod1.glb"
+   },
+   "hides": [
+    "male_thighs",
+    "male_thighs2",
+    "male_hips2",
+    "male_hips3",
+    "male_shins",
+    "male_shins2"
+   ]
+  },
+  {
+   "id": "bottom_trousers",
+   "label": "Trousers",
+   "files": {
+    "male": "mp/bottom-trousers-male.glb"
+   },
+   "lod": {
+    "male": "mp/bottom-trousers-male-lod1.glb"
+   },
+   "tint": [
+    "bottom_trousers"
+   ],
+   "hides": [
+    "male_thighs",
+    "male_thighs2",
+    "male_hips3",
+    "male_shins"
+   ]
+  },
+  {
+   "id": "bottom_wool",
+   "label": "Formal pants",
+   "files": {
+    "male": "mp/bottom-wool-male.glb"
+   },
+   "lod": {
+    "male": "mp/bottom-wool-male-lod1.glb"
+   },
+   "tint": [
+    "bottom_wool"
+   ],
+   "hides": [
+    "male_thighs",
+    "male_thighs2",
+    "male_hips3",
+    "male_shins",
+    "male_shins2"
+   ]
+  },
+  {
+   "id": "bottom_shorts",
+   "label": "Shorts",
+   "files": {
+    "male": "mp/bottom-shorts-male.glb"
+   },
+   "lod": {
+    "male": "mp/bottom-shorts-male-lod1.glb"
+   },
+   "tint": [
+    "bottom_shorts"
+   ],
+   "hides": [
+    "male_thighs",
+    "male_thighs2",
+    "male_hips2",
+    "male_hips3"
+   ]
+  },
+  {
+   "id": "bottom_skinny",
+   "label": "Skinny jeans",
+   "files": {
+    "female": "mp/bottom-skinny-female.glb"
+   },
+   "lod": {
+    "female": "mp/bottom-skinny-female-lod1.glb"
+   },
+   "hides": [
+    "female_thighs",
+    "female_shins",
+    "female_thighs2",
+    "female_hips2"
+   ]
+  },
+  {
+   "id": "bottom_ftrousers",
+   "label": "Trousers",
+   "files": {
+    "female": "mp/bottom-ftrousers-female.glb"
+   },
+   "lod": {
+    "female": "mp/bottom-ftrousers-female-lod1.glb"
+   },
+   "tint": [
+    "bottom_ftrousers"
+   ],
+   "hides": [
+    "female_thighs",
+    "female_shins",
+    "female_thighs2",
+    "female_hips2"
+   ]
+  },
+  {
+   "id": "bottom_salwar",
+   "label": "Salwar pants",
+   "files": {
+    "female": "mp/bottom-salwar-female.glb"
+   },
+   "lod": {
+    "female": "mp/bottom-salwar-female-lod1.glb"
+   },
+   "tint": [
+    "bottom_salwar"
+   ],
+   "hides": [
+    "female_thighs",
+    "female_thighs2",
+    "female_hips2"
+   ]
+  },
+  {
+   "id": "bottom_longskirt",
+   "label": "Long skirt",
+   "files": {
+    "female": "mp/bottom-longskirt-female.glb"
+   },
+   "lod": {
+    "female": "mp/bottom-longskirt-female-lod1.glb"
+   },
+   "tint": [
+    "bottom_longskirt"
+   ]
+  },
+  {
+   "id": "bottom_fshorts",
+   "label": "Denim shorts",
+   "files": {
+    "female": "mp/bottom-fshorts-female.glb"
+   },
+   "lod": {
+    "female": "mp/bottom-fshorts-female-lod1.glb"
+   },
+   "hides": [
+    "female_thighs",
+    "female_hips2"
+   ]
+  }
+ ],
+ "shoes": [
+  {
+   "id": "shoes_running",
+   "label": "Running shoes",
+   "files": {
+    "male": "mp/shoes-running-male.glb"
+   },
+   "lod": {
+    "male": "mp/shoes-running-male-lod1.glb"
+   },
+   "hides": [
+    "male_feet",
+    "male_feet3",
+    "male_feet4"
+   ]
+  },
+  {
+   "id": "shoes_oxford",
+   "label": "Oxford shoes",
+   "files": {
+    "male": "mp/shoes-oxford-male.glb"
+   },
+   "lod": {
+    "male": "mp/shoes-oxford-male-lod1.glb"
+   },
+   "hides": [
+    "male_feet",
+    "male_feet2",
+    "male_shins2",
+    "male_feet3",
+    "male_feet5"
+   ]
+  },
+  {
+   "id": "shoes_boots",
+   "label": "Ankle boots",
+   "files": {
+    "male": "mp/shoes-boots-male.glb"
+   },
+   "lod": {
+    "male": "mp/shoes-boots-male-lod1.glb"
+   },
+   "hides": [
+    "male_feet",
+    "male_feet2",
+    "male_shins2",
+    "male_feet3",
+    "male_feet4"
+   ]
+  },
+  {
+   "id": "shoes_sandals",
+   "label": "Chappals",
+   "files": {
+    "female": "mp/shoes-sandals-female.glb",
+    "male": "mp/shoes-sandals-male.glb"
+   },
+   "lod": {
+    "female": "mp/shoes-sandals-female-lod1.glb",
+    "male": "mp/shoes-sandals-male-lod1.glb"
+   },
+   "hides": [
+    "female_feet4",
+    "male_feet3"
+   ]
+  },
+  {
+   "id": "shoes_sneakers",
+   "label": "Sneakers",
+   "files": {
+    "female": "mp/shoes-sneakers-female.glb"
+   },
+   "lod": {
+    "female": "mp/shoes-sneakers-female-lod1.glb"
+   },
+   "hides": [
+    "female_feet2",
+    "female_feet4",
+    "female_feet5"
+   ]
+  },
+  {
+   "id": "shoes_flats",
+   "label": "Flats",
+   "files": {
+    "female": "mp/shoes-flats-female.glb"
+   },
+   "lod": {
+    "female": "mp/shoes-flats-female-lod1.glb"
+   },
+   "tint": [
+    "shoes_flats"
+   ],
+   "hides": [
+    "female_feet2",
+    "female_feet3",
+    "female_feet4"
+   ]
+  },
+  {
+   "id": "shoes_foxford",
+   "label": "Oxford shoes",
+   "files": {
+    "female": "mp/shoes-foxford-female.glb"
+   },
+   "lod": {
+    "female": "mp/shoes-foxford-female-lod1.glb"
+   },
+   "hides": [
+    "female_feet",
+    "female_feet2",
+    "female_feet4",
+    "female_feet5"
+   ]
+  }
+ ],
+ "clothColors": [
+  "#f1f1ee",
+  "#1d1d20",
+  "#27324f",
+  "#7c1d22",
+  "#46553a",
+  "#c4a576",
+  "#d0641f",
+  "#4f86c0",
+  "#d7b33c",
+  "#7a7a7a"
+ ],
+ "accessories": [
+  {
+   "id": "none",
+   "label": "None"
+  },
+  {
+   "id": "acc_glasses",
+   "label": "Glasses",
+   "files": {
+    "female": "mp/accessory-glasses-female.glb",
+    "male": "mp/accessory-glasses-male.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-glasses-female-lod1.glb",
+    "male": "mp/accessory-glasses-male-lod1.glb"
+   }
+  },
+  {
+   "id": "acc_library_glasses",
+   "label": "Reading glasses",
+   "files": {
+    "female": "mp/accessory-library_glasses-female.glb",
+    "male": "mp/accessory-library_glasses-male.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-library_glasses-female-lod1.glb",
+    "male": "mp/accessory-library_glasses-male-lod1.glb"
+   }
+  },
+  {
+   "id": "acc_sunglasses",
+   "label": "Sunglasses",
+   "files": {
+    "female": "mp/accessory-sunglasses-female.glb",
+    "male": "mp/accessory-sunglasses-male.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-sunglasses-female-lod1.glb",
+    "male": "mp/accessory-sunglasses-male-lod1.glb"
+   }
+  },
+  {
+   "id": "acc_newsboy",
+   "label": "Newsboy cap",
+   "files": {
+    "male": "mp/accessory-newsboy-male.glb"
+   },
+   "lod": {
+    "male": "mp/accessory-newsboy-male-lod1.glb"
+   }
+  },
+  {
+   "id": "acc_cap",
+   "label": "Cap",
+   "files": {
+    "female": "mp/accessory-cap-female.glb",
+    "male": "mp/accessory-cap-male.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-cap-female-lod1.glb",
+    "male": "mp/accessory-cap-male-lod1.glb"
+   },
+   "tint": [
+    "acc_cap"
+   ]
+  },
+  {
+   "id": "acc_beanie",
+   "label": "Beanie",
+   "files": {
+    "female": "mp/accessory-beanie-female.glb",
+    "male": "mp/accessory-beanie-male.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-beanie-female-lod1.glb",
+    "male": "mp/accessory-beanie-male-lod1.glb"
+   },
+   "tint": [
+    "acc_beanie"
+   ]
+  },
+  {
+   "id": "acc_bracelet",
+   "label": "Leather bracelet",
+   "files": {
+    "female": "mp/accessory-bracelet-female.glb",
+    "male": "mp/accessory-bracelet-male.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-bracelet-female-lod1.glb",
+    "male": "mp/accessory-bracelet-male-lod1.glb"
+   }
+  },
+  {
+   "id": "acc_hoops",
+   "label": "Hoop earrings",
+   "files": {
+    "female": "mp/accessory-hoops-female.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-hoops-female-lod1.glb"
+   }
+  },
+  {
+   "id": "acc_pearls",
+   "label": "Pearl earrings",
+   "files": {
+    "female": "mp/accessory-pearls-female.glb"
+   },
+   "lod": {
+    "female": "mp/accessory-pearls-female-lod1.glb"
+   }
+  }
+ ],
+ "credits": [
+  {
+   "asset": "eyes: high-poly",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "eyebrows: eyebrow001",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "eyelashes: eyelashes01",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "teeth: teeth_base",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "skin normal/specular maps: mindfront_skin_male_african_middleage",
+   "author": "Mindfront",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/526"
+  },
+  {
+   "asset": "eyebrows: eyebrow010",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "eyelashes: eyelashes02",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "skin texture: young_asian_male",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "skin texture: young_asian_female",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "skin texture: young_african_male",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "skin texture: young_african_female",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "hair: short02",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "hair: short04",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "hair: short01",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "hair: culturalibre_hair_02",
+   "author": "culturalibre",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/2892"
+  },
+  {
+   "asset": "hair: long01",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "hair: ponytail01",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "hair: elvs_double_mh_braid",
+   "author": "Elvaerwyn",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1336"
+  },
+  {
+   "asset": "hair: elvs_french_braid_variation",
+   "author": "Elvaerwyn",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1335"
+  },
+  {
+   "asset": "hair: toigo_blunt_bob",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1669"
+  },
+  {
+   "asset": "hair: rehmanpolanski_hair_bun_brown",
+   "author": "RehmanPolanski",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/2477"
+  },
+  {
+   "asset": "hair: short03",
+   "author": "makehuman_system",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org"
+  },
+  {
+   "asset": "facialHair: grinsegold_full_beard",
+   "author": "grinsegold",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/188"
+  },
+  {
+   "asset": "top: toigo_basic_tucked_t-shirt",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1203"
+  },
+  {
+   "asset": "top: namuhekam_male_polo_shirt",
+   "author": "namuhekam",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/2909"
+  },
+  {
+   "asset": "top: elvs_male_shirt_untucked_bd1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1800"
+  },
+  {
+   "asset": "top: elvs_male_boho_top1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1808"
+  },
+  {
+   "asset": "top: elvs_hooded_sweat_jacket1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1450"
+  },
+  {
+   "asset": "top: elvs_male_tankshirt1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1804"
+  },
+  {
+   "asset": "top: mindfront_knitted_sweater_01",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/660"
+  },
+  {
+   "asset": "top: punkduck_v_neck_top",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/419"
+  },
+  {
+   "asset": "top: toigo_shift_dress",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1724"
+  },
+  {
+   "asset": "top: punkduck_off-shoulder_long-sleeve_top",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/791"
+  },
+  {
+   "asset": "top: toigo_camisole_top",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1726"
+  },
+  {
+   "asset": "top: mindfront_cardigan_long_open_front",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1528"
+  },
+  {
+   "asset": "bottom: punkduck_male_classic_jeans",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1655"
+  },
+  {
+   "asset": "bottom: mindfront_male_trousers_1",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/746"
+  },
+  {
+   "asset": "bottom: toigo_wool_pants",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1194"
+  },
+  {
+   "asset": "bottom: elvs_male_trouser_short_1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1801"
+  },
+  {
+   "asset": "bottom: punkduck_female_tight_jeans",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/391"
+  },
+  {
+   "asset": "bottom: mindfront_female_trousers_1",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/790"
+  },
+  {
+   "asset": "bottom: toigo_harem_pants",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1728"
+  },
+  {
+   "asset": "bottom: toigo_long_full_skirt",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1727"
+  },
+  {
+   "asset": "bottom: punkduck_female_short_jeans",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/392"
+  },
+  {
+   "asset": "shoes: punkduck_running_shoes_01",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/570"
+  },
+  {
+   "asset": "shoes: mindfront_shoes_oxford_male",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/620"
+  },
+  {
+   "asset": "shoes: toigo_ankle_boots_male",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1743"
+  },
+  {
+   "asset": "shoes: elvs_male_flip_flop_sandals1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/1453"
+  },
+  {
+   "asset": "shoes: punkduck_comfortable_sneakers",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/438"
+  },
+  {
+   "asset": "shoes: toigo_ballet_flats",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1734"
+  },
+  {
+   "asset": "shoes: mindfront_shoes_oxford_female",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/619"
+  },
+  {
+   "asset": "accessory: spamrakuen_sagerfrogs_glasses_01",
+   "author": "spamrakuen",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/3331"
+  },
+  {
+   "asset": "accessory: frankyaye_glasses_library_male",
+   "author": "frankyaye",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/153"
+  },
+  {
+   "asset": "accessory: punkduck_sport-sunglasses",
+   "author": "punkduck",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/695"
+  },
+  {
+   "asset": "accessory: jujube_newsboy_cap",
+   "author": "jujube",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/78"
+  },
+  {
+   "asset": "accessory: mindfront_patrol_cap",
+   "author": "Mindfront",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/841"
+  },
+  {
+   "asset": "accessory: elvs_slouchy_beanie1",
+   "author": "Elvaerwyn",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/2088"
+  },
+  {
+   "asset": "accessory: culturalibre_leather_bracelet",
+   "author": "culturalibre",
+   "license": "CC-BY 4.0",
+   "url": "http://www.makehumancommunity.org/node/2552"
+  },
+  {
+   "asset": "accessory: ews_hoop_earrings",
+   "author": "EWS",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1242"
+  },
+  {
+   "asset": "accessory: toigo_pearl_earrings",
+   "author": "MargaretToigo",
+   "license": "CC0",
+   "url": "http://www.makehumancommunity.org/node/1029"
+  },
+  {
+   "asset": "Base human mesh, shape targets, Mixamo-compatible rig weights (MakeHuman / MPFB 2.0.18 data)",
+   "author": "MakeHuman team (Joel Palmius, Jonas Hauquier and contributors)",
+   "license": "CC0",
+   "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+  }
+ ]
+}
